@@ -1,0 +1,20 @@
+$ python qo2_gapattr.py --nproc 2
+{'records': 3150, 'errors': 0, 'passed': 3150, 'failed': 0, 'max_abs_closure_eV': 9.754432657160805e-07, 'max_abs_closure_fixed_eV': 0.09709044770723334, 'fixed_failures': 675, 'stages': {'fixed24': 2475, 'composite': 475, 'adaptive': 200}, 'with_crossings': 167, 'near_degenerate_1e6': 4, 'shift_applied': 0, 'seconds': 450}
+real 7m31.002s
+$ python qo2_calibration.py
+{'shift': -0.4530801601265182, 'a': 0.6182160504420244, 'b': 0.9911701320534463, 'oof_mae': 0.5352376722851366, 'oof_bias': -0.46555263559501353, 'n': 3921, 'folds': 5, 'n_formulas': 222}
+(summary and paired tables: qo2_results/calibration/summary.csv, paired.csv)
+real 2m59.773s
+$ python qo2_solver.py --nproc 2
+              builds      wall  conv  accepted
+variant
+insert        11.359  0.116460   1.0       1.0
+insert_blend  11.307  0.115272   1.0       1.0
+insert_gated  11.359  0.116397   1.0       1.0
+minao         11.353  0.108399   1.0       NaN
+qo2_guess     11.494  0.116603   1.0       NaN
+done 999 molecules 0 errors 974 s   (999 distinct ids; 1,000 molecules, one QM9 and one QM7 id coincide)
+real 16m15.031s
+$ python qo2_physical.py --nproc 2
+done 12000 errors 0 2130 s
+real 35m30.617s

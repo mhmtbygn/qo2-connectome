@@ -1,0 +1,7 @@
+# Python 3.12.16 for the added analyses and checks
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+pyscf==2.15.1
+pytest==9.2.0

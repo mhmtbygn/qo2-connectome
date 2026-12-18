@@ -1,0 +1,18 @@
+{
+ "records": 3150,
+ "errors": 0,
+ "passed": 3150,
+ "failed": 0,
+ "max_abs_closure_eV": 9.754432657160805e-07,
+ "max_abs_closure_fixed_eV": 0.09709044770723334,
+ "fixed_failures": 675,
+ "stages": {
+  "fixed24": 2475,
+  "composite": 475,
+  "adaptive": 200
+ },
+ "with_crossings": 167,
+ "near_degenerate_1e6": 4,
+ "shift_applied": 0,
+ "seconds": 450
+}

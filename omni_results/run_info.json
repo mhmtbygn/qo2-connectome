@@ -1,0 +1,32 @@
+{
+  "train": 433,
+  "validation": 167,
+  "train_groups": 84,
+  "validation_groups": 29,
+  "dev": 600,
+  "dev_groups": 113,
+  "selected": {
+    "dual26": {
+      "p": 26.0,
+      "ridge": 0.01,
+      "front": 0.3,
+      "score": 1.0916314012448924
+    },
+    "omni44": {
+      "p": 44.0,
+      "ridge": 0.01,
+      "front": 0.3,
+      "score": 0.8725044357797735
+    },
+    "omni44_matrix": {
+      "p": 44.0,
+      "ridge": 0.01,
+      "front": 0.0,
+      "score": 1.101041987681032
+    }
+  },
+  "xai_id": 7136,
+  "xai_closure": 1.2303517115518948e-15,
+  "cert_accepted": 250,
+  "cert_violations": 0
+}

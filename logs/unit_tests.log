@@ -1,0 +1,11 @@
+.................../root/claude-science-work/claude-042486f3/ult/pkg/qo2_basis.py:39: ResourceWarning: unclosed file <_io.TextIOWrapper name='/root/claude-science-work/claude-042486f3/ult/pkg/qo2_manifest.json' mode='r' encoding='utf-8'>
+  man = json.load(open(HERE / 'qo2_manifest.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/root/claude-science-work/claude-042486f3/ult/pkg/test_ultimate.py:108: ResourceWarning: unclosed file <_io.TextIOWrapper name='/root/claude-science-work/claude-042486f3/ult/pkg/qo2_manifest.json' mode='r' encoding='utf-8'>
+  man = json.load(open(HERE / 'qo2_manifest.json'))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+........
+----------------------------------------------------------------------
+Ran 27 tests in 1.478s
+
+OK

@@ -1,0 +1,10 @@
+model,seed,fock_lower,dens_lower,gap_lower,comm_lower,dE_lower
+Phi-compact,1,149,147,79,149,146
+Phi-compact,2,150,137,64,148,140
+Phi-compact,3,150,122,71,146,128
+Phi-compact,4,150,117,75,143,129
+Phi-compact,42,149,126,81,146,130
+QHNet-small,1,149,72,63,113,81
+QHNet-small,2,150,88,75,131,91
+QHNet-small,3,150,78,54,134,94
+QHNet-small,42,144,67,58,118,81

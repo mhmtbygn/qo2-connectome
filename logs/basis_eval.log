@@ -1,0 +1,15 @@
+$ python qo2_basis.py eval --basis def2-svp --nproc 2
+0 200 23
+20 200 386
+40 200 793
+60 200 1104
+80 200 1421
+100 200 1688
+120 200 2169
+140 200 2670
+160 200 3175
+180 200 3852
+done 1000 1000 errors 0 4311 s
+real 71m51.681s
+$ python qo2_timing.py
+{'file': 'test9_104175.npz', 'nao': 206, 'dictionary_s': 0.10261979899951257, 'projection_matmul_s': 0.04447896500096249, 'projection_einsum_s': 57.045004718998825, 'predict_s': 0.013395275000220863, 'max_abs_diff': 1.509903313490213e-14}

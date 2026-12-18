@@ -1,0 +1,19 @@
+sector,rank_from_end,relative_sv,terms,groups
+occ,1,0.0,2:-0.79; 6:+0.52; 8:+0.20; 4:+0.20; 10:+0.17; 17:-0.05,element-conditioned; local/offsite update
+occ,2,0.0,17:-0.96; 42:+0.19; 9:-0.17; 6:-0.06; 7:-0.06; 5:-0.05,distance-split update; element-conditioned; two-step paths
+occ,3,5.988038742382158e-09,42:-0.65; 9:+0.60; 17:-0.27; 7:+0.20; 5:+0.19; 43:-0.16,distance-split update; element-conditioned; two-step paths
+occ,4,1.121619593493558e-08,1:-0.81; 9:+0.39; 42:+0.37; 7:+0.13; 5:+0.12; 43:+0.09,distance-split update; element-conditioned; local/offsite update
+occ,5,0.006940483296556588,22:+0.80; 6:-0.42; 2:-0.33; 8:-0.14; 42:-0.13; 10:-0.10,element-conditioned; local/offsite update; norm-weighted
+occ,6,0.010493527080160046,21:-0.85; 1:+0.28; 42:+0.23; 9:+0.22; 5:+0.16; 7:+0.12,distance-split update; element-conditioned; local/offsite update; norm-weighted
+vir,1,0.0,2:+0.79; 6:-0.53; 8:-0.22; 10:-0.16; 4:-0.09; 42:-0.08,element-conditioned; local/offsite update
+vir,2,0.0,1:+0.78; 9:-0.39; 42:-0.32; 5:-0.28; 7:-0.18; 6:+0.09,distance-split update; element-conditioned; local/offsite update
+vir,3,1.6828267206001298e-09,42:+0.71; 9:-0.41; 5:-0.30; 6:-0.26; 17:-0.26; 7:-0.19,distance-split update; element-conditioned; two-step paths
+vir,4,4.3475995498092745e-09,17:-0.97; 42:-0.19; 9:+0.11; 5:+0.08; 6:+0.07; 7:+0.05,distance-split update; two-step paths
+vir,5,0.0042433014864517215,22:+0.74; 6:-0.38; 2:-0.33; 13:+0.22; 41:+0.18; 8:-0.14,density-coupled products; element-conditioned; local/offsite update; norm-weighted; two-step paths
+vir,6,0.004805178864564092,41:-0.64; 13:-0.60; 22:+0.32; 15:-0.23; 14:-0.13; 40:+0.11,density-coupled products; norm-weighted; two-step paths
+gen,1,0.0,1:+0.76; 5:-0.36; 42:-0.35; 9:-0.26; 7:-0.16; 43:-0.15,distance-split update; element-conditioned; local/offsite update
+gen,2,0.0,2:+0.68; 17:-0.54; 6:-0.34; 10:-0.18; 4:-0.18; 8:-0.16,element-conditioned; local/offsite update; two-step paths
+gen,3,0.0,17:-0.83; 2:-0.44; 6:+0.17; 42:+0.16; 5:-0.14; 9:-0.10,distance-split update; element-conditioned; local/offsite update; two-step paths
+gen,4,9.188587643069185e-09,42:-0.54; 5:+0.47; 6:+0.36; 9:+0.35; 43:-0.23; 7:+0.21,distance-split update; element-conditioned
+gen,5,0.0060944544438995855,22:-0.85; 6:+0.31; 2:+0.26; 42:+0.19; 8:+0.12; 21:-0.11,distance-split update; element-conditioned; local/offsite update; norm-weighted
+gen,6,0.008398505337216804,21:+0.81; 1:-0.35; 5:-0.30; 42:-0.20; 43:-0.11; 2:+0.10,distance-split update; element-conditioned; local/offsite update; norm-weighted

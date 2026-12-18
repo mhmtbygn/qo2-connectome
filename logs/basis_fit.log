@@ -1,0 +1,2 @@
+$ python qo2_basis.py fit --basis def2-svp   (output: qo2_results/basis/fit_rhf_def2-svp.json, grid_rhf_def2-svp.csv)
+real 1m34.329s

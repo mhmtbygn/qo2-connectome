@@ -1,0 +1,1 @@
+{'kind': 'phi', 'seed': 4, 'n_params': 20643, 'n_buffers': 2678, 'train_s': 130.04101791900007, 'final_loss': 0.12260328664591438, 'ckpt_bytes': 146323}

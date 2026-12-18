@@ -1,0 +1,14 @@
+{
+ "numbers_checked": 78,
+ "numbers_missing": {},
+ "numbering": {
+  "Table captions consecutive": true,
+  "Table references resolved": true,
+  "Figure captions consecutive": true,
+  "Figure references resolved": true,
+  "equation references within range": true
+ },
+ "citations_without_entry": [],
+ "entries_not_cited": []
+}
+AUDIT PASSED

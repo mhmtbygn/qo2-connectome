@@ -1,0 +1,810 @@
+{
+ "aickin1996": {
+  "type": "jour",
+  "authors": [
+   "Aickin, M.",
+   "Gensler, H."
+  ],
+  "title": "Adjusting for multiple testing when reporting research results: the Bonferroni vs Holm methods",
+  "journal": "American Journal of Public Health",
+  "volume": "86",
+  "issue": "5",
+  "pages": "726-728",
+  "year": 1996,
+  "doi": "10.2105/AJPH.86.5.726"
+ },
+ "bemis1996": {
+  "type": "jour",
+  "authors": [
+   "Bemis, G. W.",
+   "Murcko, M. A."
+  ],
+  "title": "The properties of known drugs",
+  "journal": "Journal of Medicinal Chemistry",
+  "volume": "39",
+  "issue": "15",
+  "pages": "2887-2893",
+  "year": 1996,
+  "doi": "10.1021/jm9602928"
+ },
+ "blum2009": {
+  "type": "jour",
+  "authors": [
+   "Blum, L. C.",
+   "Reymond, J.-L."
+  ],
+  "title": "970 million druglike small molecules for virtual screening in the chemical universe database GDB-13",
+  "journal": "Journal of the American Chemical Society",
+  "volume": "131",
+  "issue": "25",
+  "pages": "8732-8733",
+  "year": 2009,
+  "doi": "10.1021/ja902302h"
+ },
+ "brockherde2017": {
+  "type": "jour",
+  "authors": [
+   "Brockherde, F.",
+   "Vogt, L.",
+   "Li, L.",
+   "Tuckerman, M. E.",
+   "Burke, K.",
+   "Müller, K.-R."
+  ],
+  "title": "Bypassing the Kohn–Sham equations with machine learning",
+  "journal": "Nature Communications",
+  "volume": "8",
+  "issue": "1",
+  "pages": "872",
+  "year": 2017,
+  "doi": "10.1038/s41467-017-00839-3"
+ },
+ "davis1970": {
+  "type": "jour",
+  "authors": [
+   "Davis, C.",
+   "Kahan, W. M."
+  ],
+  "title": "The rotation of eigenvectors by a perturbation",
+  "journal": "SIAM Journal on Numerical Analysis",
+  "volume": "7",
+  "issue": "1",
+  "pages": "1-46",
+  "year": 1970,
+  "doi": "10.1137/0707001"
+ },
+ "deuflhard2011": {
+  "type": "book",
+  "authors": [
+   "Deuflhard, P."
+  ],
+  "title": "Newton Methods for Nonlinear Problems: Affine Invariance and Adaptive Algorithms",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "year": 2011,
+  "doi": "10.1007/978-3-642-23899-4",
+  "publisher": "Springer Berlin Heidelberg",
+  "place": "Berlin"
+ },
+ "eberhard2026": {
+  "type": "prep",
+  "src": "Eberhard, E.S., Kotsev, V., Güthle, T., Günnemann, S., 2026. Transferable SCF-acceleration through solver-aligned initialization learning. arXiv preprint arXiv:2604.21657. https://doi.org/10.48550/arXiv.2604.21657",
+  "doi": "10.48550/arXiv.2604.21657",
+  "year": 2026,
+  "title": "Transferable SCF-acceleration through solver-aligned initialization learning"
+ },
+ "edelman1998": {
+  "type": "jour",
+  "authors": [
+   "Edelman, A.",
+   "Arias, T. A.",
+   "Smith, S. T."
+  ],
+  "title": "The geometry of algorithms with orthogonality constraints",
+  "journal": "SIAM Journal on Matrix Analysis and Applications",
+  "volume": "20",
+  "issue": "2",
+  "pages": "303-353",
+  "year": 1998,
+  "doi": "10.1137/S0895479895290954"
+ },
+ "efron1979": {
+  "type": "jour",
+  "authors": [
+   "Efron, B."
+  ],
+  "title": "Bootstrap methods: another look at the jackknife",
+  "journal": "The Annals of Statistics",
+  "volume": "7",
+  "issue": "1",
+  "pages": "1-26",
+  "year": 1979,
+  "doi": "10.1214/aos/1176344552"
+ },
+ "feynman1939": {
+  "type": "jour",
+  "authors": [
+   "Feynman, R. P."
+  ],
+  "title": "Forces in molecules",
+  "journal": "Physical Review",
+  "volume": "56",
+  "issue": "4",
+  "pages": "340-343",
+  "year": 1939,
+  "doi": "10.1103/PhysRev.56.340"
+ },
+ "giscard2013": {
+  "type": "jour",
+  "authors": [
+   "Giscard, P.-L.",
+   "Thwaite, S. J.",
+   "Jaksch, D."
+  ],
+  "title": "Evaluating matrix functions by resummations on graphs: the method of path-sums",
+  "journal": "SIAM Journal on Matrix Analysis and Applications",
+  "volume": "34",
+  "issue": "2",
+  "pages": "445-469",
+  "year": 2013,
+  "doi": "10.1137/120862880"
+ },
+ "grisafi2019": {
+  "type": "jour",
+  "authors": [
+   "Grisafi, A.",
+   "Fabrizio, A.",
+   "Meyer, B.",
+   "Wilkins, D. M.",
+   "Corminboeuf, C.",
+   "Ceriotti, M."
+  ],
+  "title": "Transferable machine-learning model of the electron density",
+  "journal": "ACS Central Science",
+  "volume": "5",
+  "issue": "1",
+  "pages": "57-64",
+  "year": 2019,
+  "doi": "10.1021/acscentsci.8b00551"
+ },
+ "hazra2024": {
+  "type": "jour",
+  "authors": [
+   "Hazra, S.",
+   "Patil, U.",
+   "Sanvito, S."
+  ],
+  "title": "Predicting the one-particle density matrix with machine learning",
+  "journal": "Journal of Chemical Theory and Computation",
+  "volume": "20",
+  "issue": "11",
+  "pages": "4569-4578",
+  "year": 2024,
+  "doi": "10.1021/acs.jctc.4c00042"
+ },
+ "hegde2017": {
+  "type": "jour",
+  "authors": [
+   "Hegde, G.",
+   "Bowen, R. C."
+  ],
+  "title": "Machine-learned approximations to density functional theory Hamiltonians",
+  "journal": "Scientific Reports",
+  "volume": "7",
+  "issue": "1",
+  "pages": "42669",
+  "year": 2017,
+  "doi": "10.1038/srep42669"
+ },
+ "hehre1969": {
+  "type": "jour",
+  "authors": [
+   "Hehre, W. J.",
+   "Stewart, R. F.",
+   "Pople, J. A."
+  ],
+  "title": "Self-consistent molecular-orbital methods",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "51",
+  "issue": "6",
+  "pages": "2657-2664",
+  "year": 1969,
+  "doi": "10.1063/1.1672392"
+ },
+ "hjorthlarsen2017": {
+  "type": "jour",
+  "authors": [
+   "Hjorth Larsen, A.",
+   "Jørgen Mortensen, J.",
+   "Blomqvist, J.",
+   "Castelli, I. E.",
+   "Christensen, R.",
+   "Dułak, M.",
+   "Friis, J.",
+   "Groves, M. N.",
+   "Hammer, B.",
+   "Hargus, C.",
+   "Hermes, E. D.",
+   "Jennings, P. C.",
+   "Bjerre Jensen, P.",
+   "Kermode, J.",
+   "Kitchin, J. R.",
+   "Leonhard Kolsbjerg, E.",
+   "Kubal, J.",
+   "Kaasbjerg, K.",
+   "Lysgaard, S.",
+   "Bergmann Maronsson, J.",
+   "Maxson, T.",
+   "Olsen, T.",
+   "Pastewka, L.",
+   "Peterson, A.",
+   "Rostgaard, C.",
+   "Schiøtz, J.",
+   "Schütt, O.",
+   "Strange, M.",
+   "Thygesen, K. S.",
+   "Vegge, T.",
+   "Vilhelmsen, L.",
+   "Walter, M.",
+   "Zeng, Z.",
+   "Jacobsen, K. W."
+  ],
+  "title": "The atomic simulation environment—a Python library for working with atoms",
+  "journal": "Journal of Physics: Condensed Matter",
+  "volume": "29",
+  "issue": "27",
+  "pages": "273002",
+  "year": 2017,
+  "doi": "10.1088/1361-648X/aa680e"
+ },
+ "hoja2021": {
+  "type": "jour",
+  "authors": [
+   "Hoja, J.",
+   "Medrano Sandonas, L.",
+   "Ernst, B. G.",
+   "Vazquez-Mayagoitia, A.",
+   "DiStasio, R. A.",
+   "Tkatchenko, A."
+  ],
+  "title": "QM7-X, a comprehensive dataset of quantum-mechanical properties spanning the chemical space of small organic molecules",
+  "journal": "Scientific Data",
+  "volume": "8",
+  "issue": "1",
+  "pages": "43",
+  "year": 2021,
+  "doi": "10.1038/s41597-021-00812-2"
+ },
+ "lehtola2019": {
+  "type": "jour",
+  "authors": [
+   "Lehtola, S."
+  ],
+  "title": "Assessment of initial guesses for self-consistent field calculations",
+  "journal": "Journal of Chemical Theory and Computation",
+  "volume": "15",
+  "issue": "3",
+  "pages": "1593-1604",
+  "year": 2019,
+  "doi": "10.1021/acs.jctc.8b01089"
+ },
+ "li2022": {
+  "type": "jour",
+  "authors": [
+   "Li, H.",
+   "Wang, Z.",
+   "Zou, N.",
+   "Ye, M.",
+   "Xu, R.",
+   "Gong, X.",
+   "Duan, W.",
+   "Xu, Y."
+  ],
+  "title": "Deep-learning density functional theory Hamiltonian for efficient ab initio electronic-structure calculation",
+  "journal": "Nature Computational Science",
+  "volume": "2",
+  "issue": "6",
+  "pages": "367-377",
+  "year": 2022,
+  "doi": "10.1038/s43588-022-00265-6",
+  "note": "Author correction published 2024: 10.1038/s43588-024-00723-3"
+ },
+ "liu2025": {
+  "type": "prep",
+  "src": "Liu, Z., Ni, Y., Pu, Z., Sun, Q., et al., 2025. Towards a transferable acceleration method for density functional theory. arXiv preprint arXiv:2509.25724. https://doi.org/10.48550/arXiv.2509.25724",
+  "doi": "10.48550/arXiv.2509.25724",
+  "year": 2025,
+  "title": "Towards a transferable acceleration method for density functional theory"
+ },
+ "lwdin1950": {
+  "type": "jour",
+  "authors": [
+   "Löwdin, P.-O."
+  ],
+  "title": "On the non-orthogonality problem connected with the use of atomic wave functions in the theory of molecules and crystals",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "18",
+  "issue": "3",
+  "pages": "365-375",
+  "year": 1950,
+  "doi": "10.1063/1.1747632"
+ },
+ "nigam2022": {
+  "type": "jour",
+  "authors": [
+   "Nigam, J.",
+   "Willatt, M. J.",
+   "Ceriotti, M."
+  ],
+  "title": "Equivariant representations for molecular Hamiltonians and N-center atomic-scale properties",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "156",
+  "issue": "1",
+  "pages": "014115",
+  "year": 2022,
+  "doi": "10.1063/5.0072784"
+ },
+ "pulay1980": {
+  "type": "jour",
+  "authors": [
+   "Pulay, P."
+  ],
+  "title": "Convergence acceleration of iterative sequences",
+  "journal": "Chemical Physics Letters",
+  "volume": "73",
+  "issue": "2",
+  "pages": "393-398",
+  "year": 1980,
+  "doi": "10.1016/0009-2614(80)80396-4"
+ },
+ "pulay1982": {
+  "type": "jour",
+  "authors": [
+   "Pulay, P."
+  ],
+  "title": "Improved SCF convergence acceleration",
+  "journal": "Journal of Computational Chemistry",
+  "volume": "3",
+  "issue": "4",
+  "pages": "556-560",
+  "year": 1982,
+  "doi": "10.1002/jcc.540030413"
+ },
+ "ramakrishnan2014": {
+  "type": "jour",
+  "authors": [
+   "Ramakrishnan, R.",
+   "Dral, P. O.",
+   "Rupp, M.",
+   "von Lilienfeld, O. A."
+  ],
+  "title": "Quantum chemistry structures and properties of 134 kilo molecules",
+  "journal": "Scientific Data",
+  "volume": "1",
+  "issue": "1",
+  "pages": "140022",
+  "year": 2014,
+  "doi": "10.1038/sdata.2014.22"
+ },
+ "rana2025": {
+  "type": "jour",
+  "authors": [
+   "Rana, B.",
+   "Viot, N.",
+   "Martinez B, J. A.",
+   "Shao, X.",
+   "Ramos, P.",
+   "Pavanello, M."
+  ],
+  "title": "Learning the one-electron reduced density matrix at SCF convergence thresholds",
+  "journal": "Journal of Chemical Theory and Computation",
+  "volume": "21",
+  "issue": "24",
+  "pages": "12652-12663",
+  "year": 2025,
+  "doi": "10.1021/acs.jctc.5c01564"
+ },
+ "ruddigkeit2012": {
+  "type": "jour",
+  "authors": [
+   "Ruddigkeit, L.",
+   "van Deursen, R.",
+   "Blum, L. C.",
+   "Reymond, J.-L."
+  ],
+  "title": "Enumeration of 166 billion organic small molecules in the chemical universe database GDB-17",
+  "journal": "Journal of Chemical Information\nand Modeling",
+  "volume": "52",
+  "issue": "11",
+  "pages": "2864-2875",
+  "year": 2012,
+  "doi": "10.1021/ci300415d"
+ },
+ "rupp2012": {
+  "type": "jour",
+  "authors": [
+   "Rupp, M.",
+   "Tkatchenko, A.",
+   "Müller, K.-R.",
+   "von Lilienfeld, O. A."
+  ],
+  "title": "Fast and accurate modeling of molecular atomization energies with machine learning",
+  "journal": "Physical Review Letters",
+  "volume": "108",
+  "issue": "5",
+  "pages": "058301",
+  "year": 2012,
+  "doi": "10.1103/PhysRevLett.108.058301"
+ },
+ "schtt2019": {
+  "type": "jour",
+  "authors": [
+   "Schütt, K. T.",
+   "Gastegger, M.",
+   "Tkatchenko, A.",
+   "Müller, K.-R.",
+   "Maurer, R. J."
+  ],
+  "title": "Unifying machine learning and quantum chemistry with a deep neural network for molecular wavefunctions",
+  "journal": "Nature Communications",
+  "volume": "10",
+  "issue": "1",
+  "pages": "5024",
+  "year": 2019,
+  "doi": "10.1038/s41467-019-12875-2"
+ },
+ "shao2023": {
+  "type": "jour",
+  "authors": [
+   "Shao, X.",
+   "Paetow, L.",
+   "Tuckerman, M. E.",
+   "Pavanello, M."
+  ],
+  "title": "Machine learning electronic structure methods based on the one-electron reduced density matrix",
+  "journal": "Nature Communications",
+  "volume": "14",
+  "issue": "1",
+  "pages": "6281",
+  "year": 2023,
+  "doi": "10.1038/s41467-023-41953-9"
+ },
+ "stephens1994": {
+  "type": "jour",
+  "authors": [
+   "Stephens, P. J.",
+   "Devlin, F. J.",
+   "Chabalowski, C. F.",
+   "Frisch, M. J."
+  ],
+  "title": "Ab initio calculation of vibrational absorption and circular dichroism spectra using density functional force fields",
+  "journal": "The Journal of Physical Chemistry",
+  "volume": "98",
+  "issue": "45",
+  "pages": "11623-11627",
+  "year": 1994,
+  "doi": "10.1021/j100096a001"
+ },
+ "sun2018": {
+  "type": "jour",
+  "authors": [
+   "Sun, Q.",
+   "Berkelbach, T. C.",
+   "Blunt, N. S.",
+   "Booth, G. H.",
+   "Guo, S.",
+   "Li, Z.",
+   "Liu, J.",
+   "McClain, J. D.",
+   "Sayfutyarova, E. R.",
+   "Sharma, S.",
+   "Wouters, S.",
+   "Chan, G. K."
+  ],
+  "title": "PySCF: the Python-based simulations of chemistry framework",
+  "journal": "WIREs Computational Molecular Science",
+  "volume": "8",
+  "issue": "1",
+  "pages": "e1340",
+  "year": 2018,
+  "doi": "10.1002/wcms.1340"
+ },
+ "sun2020": {
+  "type": "jour",
+  "authors": [
+   "Sun, Q.",
+   "Zhang, X.",
+   "Banerjee, S.",
+   "Bao, P.",
+   "Barbry, M.",
+   "Blunt, N. S.",
+   "Bogdanov, N. A.",
+   "Booth, G. H.",
+   "Chen, J.",
+   "Cui, Z.-H.",
+   "Eriksen, J. J.",
+   "Gao, Y.",
+   "Guo, S.",
+   "Hermann, J.",
+   "Hermes, M. R.",
+   "Koh, K.",
+   "Koval, P.",
+   "Lehtola, S.",
+   "Li, Z.",
+   "Liu, J.",
+   "Mardirossian, N.",
+   "McClain, J. D.",
+   "Motta, M.",
+   "Mussard, B.",
+   "Pham, H. Q.",
+   "Pulkin, A.",
+   "Purwanto, W.",
+   "Robinson, P. J.",
+   "Ronca, E.",
+   "Sayfutyarova, E. R.",
+   "Scheurer, M.",
+   "Schurkus, H. F.",
+   "Smith, J. E. T.",
+   "Sun, C.",
+   "Sun, S.-N.",
+   "Upadhyay, S.",
+   "Wagner, L. K.",
+   "Wang, X.",
+   "White, A.",
+   "Whitfield, J. D.",
+   "Williamson, M. J.",
+   "Wouters, S.",
+   "Yang, J.",
+   "Yu, J. M.",
+   "Zhu, T.",
+   "Berkelbach, T. C.",
+   "Sharma, S.",
+   "Sokolov, A. Y.",
+   "Chan, G. K.-L."
+  ],
+  "title": "Recent developments in the PySCF program package",
+  "journal": "The Journal of Chemical Physics",
+  "volume": "153",
+  "issue": "2",
+  "pages": "024109",
+  "year": 2020,
+  "doi": "10.1063/5.0006074"
+ },
+ "sundararajan2017": {
+  "type": "prep",
+  "src": "Sundararajan, M., Taly, A., Yan, Q., 2017. Axiomatic attribution for deep networks. Proc. 34th Int. Conf. Mach. Learn. (ICML), PMLR 70, 3319–3328. https://doi.org/10.48550/arXiv.1703.01365",
+  "doi": "10.48550/arXiv.1703.01365",
+  "year": 2017,
+  "title": "Axiomatic attribution for deep networks"
+ },
+ "unke2021": {
+  "type": "prep",
+  "src": "Unke, O.T., Bogojeski, M., Gastegger, M., Geiger, M., et al., 2021. SE(3)-equivariant prediction of molecular wavefunctions and electronic densities. Adv. Neural Inf. Process. Syst. 34. https://doi.org/10.48550/arXiv.2106.02347",
+  "doi": "10.48550/arXiv.2106.02347",
+  "year": 2021,
+  "title": "SE(3)-equivariant prediction of molecular wavefunctions and electronic densities"
+ },
+ "vanlenthe2006": {
+  "type": "jour",
+  "authors": [
+   "Van Lenthe, J. H.",
+   "Zwaans, R.",
+   "Van Dam, H. J. J.",
+   "Guest, M. F."
+  ],
+  "title": "Starting SCF calculations by superposition of atomic densities",
+  "journal": "Journal of Computational Chemistry",
+  "volume": "27",
+  "issue": "8",
+  "pages": "926-932",
+  "year": 2006,
+  "doi": "10.1002/jcc.20393"
+ },
+ "weigend2005": {
+  "type": "jour",
+  "authors": [
+   "Weigend, F.",
+   "Ahlrichs, R."
+  ],
+  "title": "Balanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy",
+  "journal": "Physical Chemistry Chemical Physics",
+  "volume": "7",
+  "issue": "18",
+  "pages": "3297",
+  "year": 2005,
+  "doi": "10.1039/B508541A"
+ },
+ "wilcoxon1945": {
+  "type": "jour",
+  "authors": [
+   "Wilcoxon, F."
+  ],
+  "title": "Individual comparisons by ranking methods",
+  "journal": "Biometrics Bulletin",
+  "volume": "1",
+  "issue": "6",
+  "pages": "80",
+  "year": 1945,
+  "doi": "10.2307/3001968"
+ },
+ "yu2023b": {
+  "type": "prep",
+  "src": "Yu, H., Liu, M., Luo, Y., Strasser, A., et al., 2023b. QH9: a quantum Hamiltonian prediction benchmark for QM9 molecules. Adv. Neural Inf. Process. Syst. 36 (Datasets and Benchmarks Track). https://doi.org/10.48550/arXiv.2306.09549",
+  "doi": "10.48550/arXiv.2306.09549",
+  "year": 2023,
+  "title": "QH9: a quantum Hamiltonian prediction benchmark for QM9 molecules"
+ },
+ "yu2023a": {
+  "type": "prep",
+  "src": "Yu, H., Xu, Z., Qian, X., Qian, X., Ji, S., 2023a. Efficient and equivariant graph networks for predicting quantum Hamiltonian. Proc. 40th Int. Conf. Mach. Learn. (ICML), PMLR 202, 40412–40424. https://doi.org/10.48550/arXiv.2306.04922",
+  "doi": "10.48550/arXiv.2306.04922",
+  "year": 2023,
+  "title": "Efficient and equivariant graph networks for predicting quantum Hamiltonian"
+ },
+ "zaslavsky1982": {
+  "type": "jour",
+  "authors": [
+   "Zaslavsky, T."
+  ],
+  "title": "Signed graphs",
+  "journal": "Discrete Applied Mathematics",
+  "volume": "4",
+  "issue": "1",
+  "pages": "47-74",
+  "year": 1982,
+  "doi": "10.1016/0166-218X(82)90033-6"
+ },
+ "paige1975": {
+  "type": "jour",
+  "authors": [
+   "Paige, C. C.",
+   "Saunders, M. A."
+  ],
+  "title": "Solution of Sparse Indefinite Systems of Linear Equations",
+  "journal": "SIAM Journal on Numerical Analysis",
+  "volume": "12",
+  "issue": "4",
+  "pages": "617-629",
+  "year": 1975,
+  "doi": "10.1137/0712047"
+ },
+ "knyazev2001": {
+  "type": "jour",
+  "authors": [
+   "Knyazev, A. V."
+  ],
+  "title": "Toward the Optimal Preconditioned Eigensolver: Locally Optimal Block Preconditioned Conjugate Gradient Method",
+  "journal": "SIAM Journal on Scientific Computing",
+  "volume": "23",
+  "issue": "2",
+  "pages": "517-541",
+  "year": 2001,
+  "doi": "10.1137/S1064827500366124"
+ },
+ "virtanen2020": {
+  "type": "jour",
+  "authors": [
+   "Virtanen, P.",
+   "Gommers, R.",
+   "Oliphant, T. E.",
+   "Haberland, M.",
+   "Reddy, T.",
+   "Cournapeau, D.",
+   "Burovski, E.",
+   "Peterson, P.",
+   "Weckesser, W.",
+   "Bright, J.",
+   "van der Walt, S. J.",
+   "Brett, M.",
+   "Wilson, J.",
+   "Millman, K. J.",
+   "Mayorov, N.",
+   "Nelson, A. R. J.",
+   "Jones, E.",
+   "Kern, R.",
+   "Larson, E.",
+   "Carey, C. J.",
+   "Polat, İ.",
+   "Feng, Y.",
+   "Moore, E. W.",
+   "VanderPlas, J.",
+   "Laxalde, D.",
+   "Perktold, J.",
+   "Cimrman, R.",
+   "Henriksen, I.",
+   "Quintero, E. A.",
+   "Harris, C. R.",
+   "Archibald, A. M.",
+   "Ribeiro, A. H.",
+   "Pedregosa, F.",
+   "van Mulbregt, P.",
+   ", ",
+   "Vijaykumar, A.",
+   "Bardelli, A. P.",
+   "Rothberg, A.",
+   "Hilboll, A.",
+   "Kloeckner, A.",
+   "Scopatz, A.",
+   "Lee, A.",
+   "Rokem, A.",
+   "Woods, C. N.",
+   "Fulton, C.",
+   "Masson, C.",
+   "Häggström, C.",
+   "Fitzgerald, C.",
+   "Nicholson, D. A.",
+   "Hagen, D. R.",
+   "Pasechnik, D. V.",
+   "Olivetti, E.",
+   "Martin, E.",
+   "Wieser, E.",
+   "Silva, F.",
+   "Lenders, F.",
+   "Wilhelm, F.",
+   "Young, G.",
+   "Price, G. A.",
+   "Ingold, G.-L.",
+   "Allen, G. E.",
+   "Lee, G. R.",
+   "Audren, H.",
+   "Probst, I.",
+   "Dietrich, J. P.",
+   "Silterra, J.",
+   "Webber, J. T.",
+   "Slavič, J.",
+   "Nothman, J.",
+   "Buchner, J.",
+   "Kulick, J.",
+   "Schönberger, J. L.",
+   "de Miranda Cardoso, J. V.",
+   "Reimer, J.",
+   "Harrington, J.",
+   "Rodríguez, J. L. C.",
+   "Nunez-Iglesias, J.",
+   "Kuczynski, J.",
+   "Tritz, K.",
+   "Thoma, M.",
+   "Newville, M.",
+   "Kümmerer, M.",
+   "Bolingbroke, M.",
+   "Tartre, M.",
+   "Pak, M.",
+   "Smith, N. J.",
+   "Nowaczyk, N.",
+   "Shebanov, N.",
+   "Pavlyk, O.",
+   "Brodtkorb, P. A.",
+   "Lee, P.",
+   "McGibbon, R. T.",
+   "Feldbauer, R.",
+   "Lewis, S.",
+   "Tygier, S.",
+   "Sievert, S.",
+   "Vigna, S.",
+   "Peterson, S.",
+   "More, S.",
+   "Pudlik, T.",
+   "Oshima, T.",
+   "Pingel, T. J.",
+   "Robitaille, T. P.",
+   "Spura, T.",
+   "Jones, T. R.",
+   "Cera, T.",
+   "Leslie, T.",
+   "Zito, T.",
+   "Krauss, T.",
+   "Upadhyay, U.",
+   "Halchenko, Y. O.",
+   "Vázquez-Baeza, Y."
+  ],
+  "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+  "journal": "Nature Methods",
+  "volume": "17",
+  "issue": "3",
+  "pages": "261-272",
+  "year": 2020,
+  "doi": "10.1038/s41592-019-0686-2",
+  "note": "Author correction: 10.1038/s41592-020-0772-5"
+ }
+}

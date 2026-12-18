@@ -1,0 +1,9 @@
+{
+ "file": "test9_104175.npz",
+ "nao": 206,
+ "dictionary_s": 0.10261979899951257,
+ "projection_matmul_s": 0.04447896500096249,
+ "projection_einsum_s": 57.045004718998825,
+ "predict_s": 0.013395275000220863,
+ "max_abs_diff": 1.509903313490213e-14
+}

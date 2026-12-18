@@ -1,0 +1,13 @@
+{
+ "n_dev": 3921,
+ "n_formulas": 222,
+ "bootstrap": 1000,
+ "hp": {
+  "ridge": 0.001,
+  "front": 0.1,
+  "lam": 1.0
+ },
+ "sign_stable_all": 108,
+ "sign_stable_95": 124,
+ "n_coef": 132
+}

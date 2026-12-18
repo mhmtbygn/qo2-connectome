@@ -1,0 +1,8 @@
+# Environment used for the ULTIMATE revision (Python 3.13.18, Linux x86-64, 2 cores, no GPU)
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+pyscf==2.15.1
+rdkit==2026.9.3
+matplotlib==3.11.2

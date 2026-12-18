@@ -1,0 +1,12 @@
+test_covariance (__main__.Tests.test_covariance) ... ok
+test_fourth_paths (__main__.Tests.test_fourth_paths) ... ok
+test_mobius (__main__.Tests.test_mobius) ... ok
+test_physics_xai (__main__.Tests.test_physics_xai) ... ok
+test_resolvent (__main__.Tests.test_resolvent) ... ok
+test_rotation (__main__.Tests.test_rotation) ... ok
+test_shadow (__main__.Tests.test_shadow) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK

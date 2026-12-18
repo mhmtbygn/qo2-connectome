@@ -1,0 +1,36 @@
+{
+ "dev_unresolved": 127,
+ "dev_scaffolds": 559,
+ "dev_with_F": 37,
+ "dev_n": 3921,
+ "test_classes": {
+  "acyclic": {
+   "q7": 487,
+   "t8": 134,
+   "t9": 83
+  },
+  "novel_scaffold": {
+   "q7": 133,
+   "t8": 132,
+   "t9": 286
+  },
+  "scaffold_in_dev": {
+   "q7": 376,
+   "t8": 692,
+   "t9": 578
+  },
+  "unresolved": {
+   "q7": 4,
+   "t8": 42,
+   "t9": 53
+  }
+ },
+ "test_with_F": {
+  "q7": 0,
+  "t8": 12,
+  "t9": 12
+ },
+ "q7_conn_in_dev": 315,
+ "q7_key_in_dev": 262,
+ "qm9_conn_in_dev": 0
+}

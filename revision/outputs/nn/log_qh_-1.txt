@@ -1,0 +1,1 @@
+{'kind': 'qh', 'seed': -1, 'n_params': 122321, 'n_buffers': 64905, 'train_s': 0.034538860000111526, 'final_loss': None, 'ckpt_bytes': 895351}

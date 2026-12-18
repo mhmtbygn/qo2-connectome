@@ -1,0 +1,6 @@
+-r requirements_xs.txt
+ase==3.30.0
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu
+e3nn==0.5.8
+matplotlib==3.10.8
