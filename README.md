@@ -66,4 +66,4 @@ Validation stage:
 
 ## Licence
 
-The authors will add the licence of this code before public release.
+MIT Licence (see `LICENSE`). The QHNet files fetched by `get_qh.py` are not part of this repository and remain under their upstream licence.
